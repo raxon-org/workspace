@@ -396,7 +396,7 @@ class Ollama extends Controller {
                         'status'  => 'start'
                     ]
                 ]);
-                if(array_key_exists('node', $read)){
+                if(is_array($read) && array_key_exists('node', $read)){
                     if($read['node']->status === 'finish'){
                         echo "id: $id\n";
                         echo "event: ping\n";
@@ -414,7 +414,6 @@ class Ollama extends Controller {
                         break;
                     }
                 }
-
             }
             if(
                 ($counter / 2) >= $timeout &&
