@@ -75,6 +75,7 @@ setup.post = (event) => {
     const data = form.data('serialize');
     //loading
     setup.loader('start');
+    console.log(data);
     form.request(data, null, (url, response) => {
         //end loading
         setup.loader('end');
