@@ -3,7 +3,7 @@
     <div class="system-setup">
         <form
                 name="system_setup"
-                data-url="{{literal}}{{server.url(\"{{/literal}}{{options('backend.host')}}{{literal}}\")}}{{/literal}}User/Login/"
+                data-url="{{literal}}{{server.url(\"{{/literal}}{{options('backend.host')}}{{literal}}\")}}{{/literal}}User/Create/"
                 method="post"
         >
             <label for="email"><i class="fas fa-user""></i></label>

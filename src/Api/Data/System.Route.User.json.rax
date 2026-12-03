@@ -12,6 +12,16 @@
                 ]
             },
             {
+                "name": "user-create",
+                "path": "/User/Create/",
+                "host": "{{options('backend.host')}}",
+                "controller": "Domain:{{app.controller.host(options('backend.host'))}}:Controller:User:create",
+                "priority": 2013,
+                "method": [
+                    "GET"
+                ]
+            },
+            {
                 "name": "user-login",
                 "path": "/User/Login/",
                 "host": "{{options('backend.host')}}",

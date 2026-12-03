@@ -101,6 +101,22 @@ class User extends Controller {
      * @throws ErrorException
      * @throws Exception
      */
+    public static function create(App $object): null|Response
+    {
+        if (Handler::method() === 'POST') {
+            $data = Module::create($object, $object->request());
+            return new Response(
+                $data,
+                Response::TYPE_JSON
+            );
+        }
+        return null;
+    }
+
+    /**
+     * @throws ErrorException
+     * @throws Exception
+     */
     public static function login(App $object): null|Response
     {
         if (Handler::method() === 'POST') {

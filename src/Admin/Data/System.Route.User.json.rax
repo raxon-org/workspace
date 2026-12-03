@@ -13,11 +13,22 @@
         ]
       },
       {
+          "name": "user-create",
+          "path": "\/User\/Create\/",
+          "host": "{{options('frontend.host')}}",
+          "controller": "Domain:{{app.controller.host(options('frontend.host'))}}:Controller:User:create",
+          "priority": 2005,
+          "method": [
+            "GET",
+            "POST"
+          ]
+      },
+      {
         "name": "user-login-blocked",
         "path": "\/User\/Login\/Blocked\/",
         "host": "{{options('frontend.host')}}",
         "controller": "Domain:{{app.controller.host(options('frontend.host'))}}:Controller:User:login.blocked",
-        "priority": 2005,
+        "priority": 2006,
         "method": [
           "GET"
         ]
@@ -27,7 +38,7 @@
         "path": "\/User\/Logout\/",
         "host": "{{options('frontend.host')}}",
         "controller": "Domain:{{app.controller.host(options('frontend.host'))}}:Controller:User:logout",
-        "priority": 2006,
+        "priority": 2007,
         "method": [
           "GET",
           "POST"
