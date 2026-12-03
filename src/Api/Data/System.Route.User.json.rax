@@ -16,7 +16,7 @@
                 "path": "/User/Create/",
                 "host": "{{options('backend.host')}}",
                 "controller": "Domain:{{app.controller.host(options('backend.host'))}}:Controller:User:create",
-                "priority": 2013,
+                "priority": 2014,
                 "method": [
                     "GET"
                 ]
@@ -26,7 +26,7 @@
                 "path": "/User/Login/",
                 "host": "{{options('backend.host')}}",
                 "controller": "Domain:{{app.controller.host(options('backend.host'))}}:Controller:User:login",
-                "priority": 2013,
+                "priority": 2015,
                 "method": [
                     "POST"
                 ]
@@ -36,7 +36,7 @@
                 "path": "/User/Current/",
                 "host": "{{options('backend.host')}}",
                 "controller": "Domain:{{app.controller.host(options('backend.host'))}}:Controller:User:current",
-                "priority": 2014,
+                "priority": 2016,
                 "method": [
                     "GET"
                 ]
@@ -46,7 +46,7 @@
                 "path": "/User/Refresh/Token/",
                 "host": "{{options('backend.host')}}",
                 "controller": "Domain:{{app.controller.host(options('backend.host'))}}:Controller:User:refresh.token",
-                "priority": 2015,
+                "priority": 2017,
                 "method": [
                     "GET"
                 ]
