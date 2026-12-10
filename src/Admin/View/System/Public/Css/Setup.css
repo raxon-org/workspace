@@ -1,5 +1,5 @@
 section[name="system-setup"] {
-    width: 400px;
+    width: 360px;
     height: 300px;
     position: absolute;
     left: calc(50% - 200px);
@@ -20,6 +20,10 @@ section[name="system-setup"] h1 {
     padding-right: 20px;
     background-color: rgba(255, 124, 13, 1);
     border-top-left-radius: 25px;
+}
+
+section[name="system-setup"] h1 i {
+    margin-right: 10px;
 }
 
 section[name="system-setup"] label {
