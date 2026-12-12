@@ -28,8 +28,8 @@ class User extends Controller {
      */
     public static function login(App $object){
         $name = User::name(__FUNCTION__, __CLASS__, '/');
-
-        $system = $object->config('project.dir.data') . 'Sqlite/System.db';
+        $system = $object->config('project.dir.node') . 'Data/Account.User.json';
+        //$system = $object->config('project.dir.data') . 'Sqlite/System.db';
         if(!File::exist($system)){
             Core::redirect('/System/Setup/');
         }
