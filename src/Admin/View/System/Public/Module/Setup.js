@@ -90,22 +90,8 @@ setup.post = (event) => {
             }
         }
         else if(!is.empty(response.node)){
-            const error = form.select('.user-login-error');
-            if(error){
-                error.html('');
-            }
             const route = setup.get('route.frontend.start');
-            console.log(route);
-            localStorage.setItem('token', response.node?.token);
-            localStorage.setItem('refreshToken', response.node?.refreshToken);
-            const node = response.node;
-            delete node.token;
-            delete node.refreshToken;
-            setup.data(node);
-            if(route){
-                window.history.pushState(route, route, route);
-                request(route, response);
-            }
+            _('_').redirect(route);
         }
 
     });
