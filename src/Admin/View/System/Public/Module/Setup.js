@@ -115,7 +115,7 @@ setup.init = (data) => {
     setup.show();
     setup.data(data);
     setup.form();
-    setup.forgot();
+    //setup.forgot();
     setup.focus();
 }
 
